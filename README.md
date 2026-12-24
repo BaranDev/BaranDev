@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/BaranDev/BaranDev/main/hosted%20files/banner.webp" width="1000" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BaranDev/BaranDev/main/hosted%20files/banner-night.webp">
+    <img alt="Cevdet Baran Oral, Full Stack Developer. A panda sleeps in a hollow tree with two rabbits on its back and a laptop still on" src="https://raw.githubusercontent.com/BaranDev/BaranDev/main/hosted%20files/banner.webp" width="1000" />
+  </picture>
 </div>
 
 <br>
@@ -32,14 +35,20 @@
 <br>
 
 <div align="center">
-  <img alt="" src="https://questlog.cc/decorations/forest-divider" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/forest-divider?time=night">
+    <img alt="" src="https://questlog.cc/decorations/forest-divider" width="100%" />
+  </picture>
 </div>
 
 <br>
 
 <br>
 <div align="center">
-  <img alt="About Me" src="https://questlog.cc/decorations/reading-nook?title=About%20Me" width="700" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/reading-nook?title=About%20Me&time=night">
+    <img alt="About Me" src="https://questlog.cc/decorations/reading-nook?title=About%20Me" width="700" />
+  </picture>
 </div>
 <br>
 
@@ -81,28 +90,31 @@ const developer = {
   <a href="https://github.com/BaranDev/questlog-github-stats">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/stats?user=BaranDev&scene=forest&subtitle=Full+Stack+Developer&time=night">
-      <img alt="BaranDev's Character Sheet" src="https://questlog.cc/stats?user=BaranDev&scene=forest&subtitle=Full+Stack+Developer&time=day" width="700" />
+      <img alt="GitHub stats" src="https://questlog.cc/stats?user=BaranDev&scene=forest&subtitle=Full+Stack+Developer&time=day" width="700" />
     </picture>
   </a>
   <br>
   <a href="https://github.com/BaranDev/questlog-github-stats">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/languages?user=BaranDev&scene=forest&time=night">
-      <img alt="BaranDev's Spellbook" src="https://questlog.cc/languages?user=BaranDev&scene=forest&time=day" width="700" />
+      <img alt="Top languages" src="https://questlog.cc/languages?user=BaranDev&scene=forest&time=day" width="700" />
     </picture>
   </a>
   <br>
   <a href="https://github.com/BaranDev/questlog-github-stats">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/streak?user=BaranDev&scene=forest&time=night">
-      <img alt="BaranDev's Campfire" src="https://questlog.cc/streak?user=BaranDev&scene=forest&time=day" width="700" />
+      <img alt="GitHub streak" src="https://questlog.cc/streak?user=BaranDev&scene=forest&time=day" width="700" />
     </picture>
   </a>
 </div>
 
 <br>
 <div align="center">
-  <img alt="Technical Skills" src="https://questlog.cc/decorations/workbench?title=Technical%20Skills" width="700" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/workbench?title=Technical%20Skills&time=night">
+    <img alt="Technical Skills" src="https://questlog.cc/decorations/workbench?title=Technical%20Skills" width="700" />
+  </picture>
 </div>
 <br>
 
@@ -134,7 +146,10 @@ const developer = {
 
 <br>
 <div align="center">
-  <img alt="Learning Focus" src="https://questlog.cc/decorations/crystal-owl?title=Learning%20Focus" width="700" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/crystal-owl?title=Learning%20Focus&time=night">
+    <img alt="Learning Focus" src="https://questlog.cc/decorations/crystal-owl?title=Learning%20Focus" width="700" />
+  </picture>
 </div>
 <br>
 
@@ -164,7 +179,10 @@ const developer = {
 
 <br>
 <div align="center">
-  <img alt="GitHub Activity" src="https://questlog.cc/decorations/enchanted-clearing?title=GitHub%20Activity" width="700" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/enchanted-clearing?title=GitHub%20Activity&time=night">
+    <img alt="GitHub Activity" src="https://questlog.cc/decorations/enchanted-clearing?title=GitHub%20Activity" width="700" />
+  </picture>
 </div>
 <br>
 
@@ -178,7 +196,10 @@ const developer = {
 
 <br>
 <div align="center">
-  <img alt="Connect" src="https://questlog.cc/decorations/raven-moon?title=Connect" width="700" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/raven-moon?title=Connect&time=night">
+    <img alt="Connect" src="https://questlog.cc/decorations/raven-moon?title=Connect" width="700" />
+  </picture>
 </div>
 <br>
 
@@ -201,7 +222,10 @@ const developer = {
 <br>
 
 <div align="center">
-  <img alt="" src="https://questlog.cc/decorations/forest-footer" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/forest-footer?time=night">
+    <img alt="" src="https://questlog.cc/decorations/forest-footer" width="100%" />
+  </picture>
 </div>
 
 <div align="center">
