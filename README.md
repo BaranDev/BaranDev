@@ -172,7 +172,12 @@ const developer = {
 </table>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/BaranDev/BaranDev/output/quests.png" width="700" />
+  <a href="https://github.com/BaranDev/questlog-github-stats">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/BaranDev/quests/night">
+      <img alt="Recent repositories" src="https://questlog.cc/BaranDev/quests" width="700" />
+    </picture>
+  </a>
 </div>
 
 </div>
@@ -189,7 +194,12 @@ const developer = {
 <div align="center">
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/BaranDev/BaranDev/output/forest.png" width="700" />
+  <a href="https://github.com/BaranDev/questlog-github-stats">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/BaranDev/forest/night">
+      <img alt="Contribution forest" src="https://questlog.cc/BaranDev/forest" width="700" />
+    </picture>
+  </a>
 </div>
 
 </div>
