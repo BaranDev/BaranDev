@@ -19,7 +19,7 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/BaranDev/questlog-github-stats">
+  <a href="https://questlog.cc">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/BaranDev/visitors/forest/night">
       <img alt="Visitors" src="https://questlog.cc/BaranDev/visitors/forest/day" width="480" />
@@ -90,21 +90,21 @@ const developer = {
 </table>
 
 <div align="center">
-  <a href="https://github.com/BaranDev/questlog-github-stats">
+  <a href="https://questlog.cc">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/stats?user=BaranDev&scene=forest&subtitle=Full+Stack+Developer&time=night">
       <img alt="GitHub stats" src="https://questlog.cc/stats?user=BaranDev&scene=forest&subtitle=Full+Stack+Developer&time=day" width="700" />
     </picture>
   </a>
   <br>
-  <a href="https://github.com/BaranDev/questlog-github-stats">
+  <a href="https://questlog.cc">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/languages?user=BaranDev&scene=forest&time=night">
       <img alt="Top languages" src="https://questlog.cc/languages?user=BaranDev&scene=forest&time=day" width="700" />
     </picture>
   </a>
   <br>
-  <a href="https://github.com/BaranDev/questlog-github-stats">
+  <a href="https://questlog.cc">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/streak?user=BaranDev&scene=forest&time=night">
       <img alt="GitHub streak" src="https://questlog.cc/streak?user=BaranDev&scene=forest&time=day" width="700" />
@@ -175,7 +175,7 @@ const developer = {
 </table>
 
 <div align="center">
-  <a href="https://github.com/BaranDev/questlog-github-stats">
+  <a href="https://questlog.cc">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/BaranDev/quests/night">
       <img alt="Recent repositories" src="https://questlog.cc/BaranDev/quests" width="700" />
@@ -197,7 +197,7 @@ const developer = {
 <div align="center">
 
 <div align="center">
-  <a href="https://github.com/BaranDev/questlog-github-stats">
+  <a href="https://questlog.cc">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/BaranDev/forest/night">
       <img alt="Contribution forest" src="https://questlog.cc/BaranDev/forest" width="700" />
