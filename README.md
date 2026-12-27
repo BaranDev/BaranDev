@@ -19,10 +19,13 @@
 </div>
 
 <div align="center">
-  <a href="https://komarev.com/ghpvc/?username=barandev">
-    <img src="https://komarev.com/ghpvc/?username=barandev&style=for-the-badge&color=8FBC8F&labelColor=0d1a0d&label=VISITORS" />
+  <a href="https://github.com/BaranDev/questlog-github-stats">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/BaranDev/visitors/forest/night">
+      <img alt="Visitors" src="https://questlog.cc/BaranDev/visitors/forest/day" width="480" />
+    </picture>
   </a>
-  &nbsp;
+  <br><br>
   <a href="mailto:contact@cevdetbaran.com">
     <img src="https://img.shields.io/badge/MAIL-cevdetbaranoral-D14836?style=for-the-badge&logo=gmail&logoColor=F5F5E8&labelColor=0d1a0d" />
   </a>
