@@ -1,246 +1,98 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BaranDev/BaranDev/main/hosted%20files/banner-night.webp">
-    <img alt="Cevdet Baran Oral, Full Stack Developer. A panda sleeps in a hollow tree with two rabbits on its back and a laptop still on" src="https://raw.githubusercontent.com/BaranDev/BaranDev/main/hosted%20files/banner.webp" width="1000" />
-  </picture>
-</div>
 
-<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BaranDev/BaranDev/main/hosted%20files/banner-night.webp"><img alt="Cevdet Baran Oral, Full Stack Developer. A panda sleeps in a hollow tree with two rabbits on its back and a laptop still on" src="https://raw.githubusercontent.com/BaranDev/BaranDev/main/hosted%20files/banner.webp" width="1000" /></picture>
 
-<div align="center">
+<a href="mailto:contact@cevdetbaran.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=F5F5E8&labelColor=0d1a0d" /></a> &nbsp; <a href="https://www.linkedin.com/in/cevdetbaranoral/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=F5F5E8&labelColor=0d1a0d" /></a> &nbsp; <a href="https://cevdetbaran.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-8FBC8F?style=for-the-badge&logo=googlechrome&logoColor=F5F5E8&labelColor=0d1a0d" /></a>
 
-```diff
-@@                    Welcome to My GitHub Profile                      @@
-+                      Cevdet Baran Oral                                +
-!                     Full Stack Developer                              !
-#                     Software Engineer                                 #
-```
+<a href="https://questlog.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/BaranDev/visitors/forest/night"><img alt="Visitors" src="https://questlog.cc/BaranDev/visitors/forest/day" width="480" /></picture></a>
 
 </div>
 
 <div align="center">
-  <a href="https://questlog.cc">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/BaranDev/visitors/forest/night">
-      <img alt="Visitors" src="https://questlog.cc/BaranDev/visitors/forest/day" width="480" />
-    </picture>
-  </a>
-  <br><br>
-  <a href="mailto:contact@cevdetbaran.com">
-    <img src="https://img.shields.io/badge/MAIL-cevdetbaranoral-D14836?style=for-the-badge&logo=gmail&logoColor=F5F5E8&labelColor=0d1a0d" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/cevdetbaranoral/">
-    <img src="https://img.shields.io/badge/LINKEDIN-connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=F5F5E8&labelColor=0d1a0d" />
-  </a>
-</div>
 
-<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/reading-nook?title=About%20Me&note=Full%20stack%20developer%7Cfrom%20Famagusta%2C%20Cyprus&time=night"><img alt="About me: full stack developer from Famagusta, Cyprus" src="https://questlog.cc/decorations/reading-nook?title=About%20Me&note=Full%20stack%20developer%7Cfrom%20Famagusta%2C%20Cyprus" width="700" /></picture>
+
+</div>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/forest-divider?time=night">
-    <img alt="" src="https://questlog.cc/decorations/forest-divider" width="100%" />
-  </picture>
+
+I build web apps from the first sketch to the server they run on.<br>
+Also into interface design, vector animation, music production and data science.
+
 </div>
 
-<br>
-
-<br>
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/reading-nook?title=About%20Me&time=night">
-    <img alt="About Me" src="https://questlog.cc/decorations/reading-nook?title=About%20Me" width="700" />
-  </picture>
+
+<a href="https://questlog.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/stats?user=BaranDev&scene=forest&subtitle=Full+Stack+Developer&time=night"><img alt="GitHub stats" src="https://questlog.cc/stats?user=BaranDev&scene=forest&subtitle=Full+Stack+Developer&time=day" width="700" /></picture></a>
+
+<a href="https://questlog.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/languages?user=BaranDev&scene=forest&time=night"><img alt="Top languages" src="https://questlog.cc/languages?user=BaranDev&scene=forest&time=day" width="700" /></picture></a>
+
+<a href="https://questlog.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/streak?user=BaranDev&scene=forest&time=night"><img alt="GitHub streak" src="https://questlog.cc/streak?user=BaranDev&scene=forest&time=day" width="700" /></picture></a>
+
 </div>
-<br>
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/guild-hall?title=Projects&note=Things%20I%20made%2C%20open%20to%20everyone&time=night"><img alt="Projects" src="https://questlog.cc/decorations/guild-hall?title=Projects&note=Things%20I%20made%2C%20open%20to%20everyone" width="700" /></picture>
+
+</div>
+
+<div align="center">
+
+<a href="https://github.com/BaranDev/questlog-github-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/castle?title=questlog&note=Pixel%20art%20for%7Cyour%20README&text_size=big&time=night"><img alt="questlog: pixel art for your GitHub README" src="https://questlog.cc/decorations/castle?title=questlog&note=Pixel%20art%20for%7Cyour%20README&text_size=big" width="410" /></picture></a>
+<a href="https://github.com/BaranDev/claude-code-launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/observatory?title=Claude%20Launcher&note=Find%20any%20chat%2C%7Cresume%20it&text_size=big&time=night"><img alt="Claude Launcher: find and resume every Claude Code chat" src="https://questlog.cc/decorations/observatory?title=Claude%20Launcher&note=Find%20any%20chat%2C%7Cresume%20it&text_size=big" width="410" /></picture></a>
+
+<a href="https://github.com/BaranDev/satisfactory-automation-tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/war-room?title=Satisfactory%20Planner&note=Plan%20your%20factory%7Ctogether&text_size=big&time=night"><img alt="Satisfactory Planner: plan your factory together" src="https://questlog.cc/decorations/war-room?title=Satisfactory%20Planner&note=Plan%20your%20factory%7Ctogether&text_size=big" width="410" /></picture></a>
+<a href="https://cevdetbaran.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/cloud-kingdom?title=My%20Portfolio&note=A%20retro%20arcade%7Cmade%20of%20voxels&text_size=big&time=night"><img alt="My portfolio, a retro arcade made of voxels" src="https://questlog.cc/decorations/cloud-kingdom?title=My%20Portfolio&note=A%20retro%20arcade%7Cmade%20of%20voxels&text_size=big" width="410" /></picture></a>
+
+</div>
+
+<div align="center">
+
+<a href="https://questlog.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/BaranDev/quests/night"><img alt="Recent repositories" src="https://questlog.cc/BaranDev/quests" width="700" /></picture></a>
+
+</div>
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/workbench?title=Technical%20Skills&note=What%20I%20build%20with&time=night"><img alt="Technical skills" src="https://questlog.cc/decorations/workbench?title=Technical%20Skills&note=What%20I%20build%20with" width="700" /></picture>
+
+</div>
 
 <table align="center">
-<tr>
-<td>
-
-```javascript
-const developer = {
-  name: 'Cevdet Baran Oral',
-  location: 'Famagusta, Cyprus',
-  role: 'Full Stack Developer',
-  
-  learning: [
-    'Machine Learning',
-    'Quantum Computing',
-    'Data Analytics'
-  ],
-  
-  skills: [
-    'UI/UX Design',
-    'Vector Animation',
-    'Music Production',
-    'Data Science',
-    'Quantum Computing',
-    'Fullstack Web Development',
-    'System Architecture Designer'
-  ],
-  
-  contact: 'contact@cevdetbaran.com'
-};
-```
-
-</td>
-</tr>
+<tr><td><b>Languages</b></td><td><img alt="python, javascript, typescript, java, cs, cpp, c, html, css" src="https://skillicons.dev/icons?i=python,javascript,typescript,java,cs,cpp,c,html,css&theme=dark&perline=11" /></td></tr>
+<tr><td><b>Frontend</b></td><td><img alt="react, nextjs, vue, angular, redux, tailwind, bootstrap, jquery, webpack" src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,redux,tailwind,bootstrap,jquery,webpack&theme=dark&perline=11" /></td></tr>
+<tr><td><b>Backend</b></td><td><img alt="nodejs, express, flask, fastapi, django, dotnet, graphql, firebase" src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,django,dotnet,graphql,firebase&theme=dark&perline=11" /></td></tr>
+<tr><td><b>Databases</b></td><td><img alt="postgres, mongodb, mysql, sqlite, redis" src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis&theme=dark&perline=11" /></td></tr>
+<tr><td><b>Cloud and DevOps</b></td><td><img alt="docker, kubernetes, aws, azure, gcp, netlify, vercel, heroku, jenkins, terraform, ansible" src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,gcp,netlify,vercel,heroku,jenkins,terraform,ansible&theme=dark&perline=11" /></td></tr>
+<tr><td><b>Testing and tools</b></td><td><img alt="jest, cypress, selenium, postman, git, github, gitlab, vscode, visualstudio, idea, anaconda" src="https://skillicons.dev/icons?i=jest,cypress,selenium,postman,git,github,gitlab,vscode,visualstudio,idea,anaconda&theme=dark&perline=11" /></td></tr>
+<tr><td><b>Design, 3D and music</b></td><td><img alt="figma, ps, ai, blender, unity, unreal, ableton" src="https://skillicons.dev/icons?i=figma,ps,ai,blender,unity,unreal,ableton&theme=dark&perline=11" /></td></tr>
 </table>
 
 <div align="center">
-  <a href="https://questlog.cc">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/stats?user=BaranDev&scene=forest&subtitle=Full+Stack+Developer&time=night">
-      <img alt="GitHub stats" src="https://questlog.cc/stats?user=BaranDev&scene=forest&subtitle=Full+Stack+Developer&time=day" width="700" />
-    </picture>
-  </a>
-  <br>
-  <a href="https://questlog.cc">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/languages?user=BaranDev&scene=forest&time=night">
-      <img alt="Top languages" src="https://questlog.cc/languages?user=BaranDev&scene=forest&time=day" width="700" />
-    </picture>
-  </a>
-  <br>
-  <a href="https://questlog.cc">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/streak?user=BaranDev&scene=forest&time=night">
-      <img alt="GitHub streak" src="https://questlog.cc/streak?user=BaranDev&scene=forest&time=day" width="700" />
-    </picture>
-  </a>
-</div>
 
-<br>
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/workbench?title=Technical%20Skills&time=night">
-    <img alt="Technical Skills" src="https://questlog.cc/decorations/workbench?title=Technical%20Skills" width="700" />
-  </picture>
-</div>
-<br>
-
-<div align="center">
-
-| [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Cinzel&size=20&pause=1000&color=8FBC8F&center=true&vCenter=true&repeat=false&width=280&lines=Programming+Languages)](https://git.io/typing-svg) | [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Cinzel&size=20&pause=1000&color=8FBC8F&center=true&vCenter=true&repeat=false&width=280&lines=Frontend+Development)](https://git.io/typing-svg) | [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Cinzel&size=20&pause=1000&color=8FBC8F&center=true&vCenter=true&repeat=false&width=280&lines=Backend+Development)](https://git.io/typing-svg) |
-| :---: | :---: | :---: |
-| <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,javascript,typescript&theme=dark" /></a> | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,vue,angular&theme=dark" /></a> | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,flask,fastapi&theme=dark" /></a> |
-| <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,cs,cpp&theme=dark" /></a> | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=tailwind,bootstrap,redux&theme=dark" /></a> | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=express,dotnet,django&theme=dark" /></a> |
-| <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=c,html,css&theme=dark" /></a> | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nextjs,webpack,jquery&theme=dark" /></a> | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=graphql,firebase,docker&theme=dark" /></a> |
-
-<br>
-
-| [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Cinzel&size=20&pause=1000&color=8FBC8F&center=true&vCenter=true&repeat=false&width=280&lines=Databases)](https://git.io/typing-svg) | [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Cinzel&size=20&pause=1000&color=8FBC8F&center=true&vCenter=true&repeat=false&width=280&lines=Cloud+%26+DevOps)](https://git.io/typing-svg) | [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Cinzel&size=20&pause=1000&color=8FBC8F&center=true&vCenter=true&repeat=false&width=280&lines=Design+%26+3D)](https://git.io/typing-svg) |
-| :---: | :---: | :---: |
-| <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" /></a> | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=aws,azure,gcp&theme=dark" /></a> | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" /></a> |
-| <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=sqlite,redis&theme=dark" /></a> | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=heroku,netlify,vercel&theme=dark" /></a> | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=blender,unity,unreal&theme=dark" /></a> |
-| | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" /></a> | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ableton&theme=dark" /></a> |
-
-<br>
-
-| [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Cinzel&size=20&pause=1000&color=8FBC8F&center=true&vCenter=true&repeat=false&width=280&lines=Testing+%26+QA)](https://git.io/typing-svg) | [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Cinzel&size=20&pause=1000&color=8FBC8F&center=true&vCenter=true&repeat=false&width=280&lines=CI%2FCD+%26+Automation)](https://git.io/typing-svg) | [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Cinzel&size=20&pause=1000&color=8FBC8F&center=true&vCenter=true&repeat=false&width=280&lines=Development+Tools)](https://git.io/typing-svg) |
-| :---: | :---: | :---: |
-| <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=jest,cypress,selenium&theme=dark" /></a> | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=jenkins,terraform,ansible&theme=dark" /></a> | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,gitlab&theme=dark" /></a> |
-| <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postman&theme=dark" /></a> | | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea&theme=dark" /></a> |
-| | | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=anaconda&theme=dark" /></a> |
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/crystal-owl?title=Learning%20Now&note=Machine%20learning%2C%20data%20analytics%7Cand%20quantum%20computing&time=night"><img alt="Learning now: machine learning, quantum computing, data analytics" src="https://questlog.cc/decorations/crystal-owl?title=Learning%20Now&note=Machine%20learning%2C%20data%20analytics%7Cand%20quantum%20computing" width="700" /></picture>
 
 </div>
 
-<br>
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/crystal-owl?title=Learning%20Focus&time=night">
-    <img alt="Learning Focus" src="https://questlog.cc/decorations/crystal-owl?title=Learning%20Focus" width="700" />
-  </picture>
-</div>
-<br>
-
 <div align="center">
 
-<table>
-<tr>
-<td align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/enchanted-clearing?title=GitHub%20Activity&note=One%20tree%20for%20every%20month&time=night"><img alt="GitHub activity" src="https://questlog.cc/decorations/enchanted-clearing?title=GitHub%20Activity&note=One%20tree%20for%20every%20month" width="700" /></picture>
 
-**Current Technologies**
-
-- Machine Learning & AI  
-- Quantum Computing  
-- Data Analytics  
-- Advanced UI/UX Design  
-- Music Production Technology  
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-  <a href="https://questlog.cc">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/BaranDev/quests/night">
-      <img alt="Recent repositories" src="https://questlog.cc/BaranDev/quests" width="700" />
-    </picture>
-  </a>
-</div>
+<a href="https://questlog.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/BaranDev/forest/night"><img alt="Contribution forest" src="https://questlog.cc/BaranDev/forest" width="700" /></picture></a>
 
 </div>
 
-<br>
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/enchanted-clearing?title=GitHub%20Activity&time=night">
-    <img alt="GitHub Activity" src="https://questlog.cc/decorations/enchanted-clearing?title=GitHub%20Activity" width="700" />
-  </picture>
-</div>
-<br>
-
 <div align="center">
 
-<div align="center">
-  <a href="https://questlog.cc">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/BaranDev/forest/night">
-      <img alt="Contribution forest" src="https://questlog.cc/BaranDev/forest" width="700" />
-    </picture>
-  </a>
-</div>
+<a href="mailto:contact@cevdetbaran.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/raven-moon?title=Say%20Hello&note=contact@cevdetbaran.com&time=night"><img alt="Say hello: contact@cevdetbaran.com" src="https://questlog.cc/decorations/raven-moon?title=Say%20Hello&note=contact@cevdetbaran.com" width="700" /></picture></a>
 
 </div>
 
-<br>
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/raven-moon?title=Connect&time=night">
-    <img alt="Connect" src="https://questlog.cc/decorations/raven-moon?title=Connect" width="700" />
-  </picture>
-</div>
-<br>
 
-<div align="center">
-  
-  <a href="mailto:contact@cevdetbaran.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=F5F5E8&labelColor=0d1a0d" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/cevdetbaranoral/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=F5F5E8&labelColor=0d1a0d" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/BaranDev">
-    <img src="https://img.shields.io/badge/GitHub-8FBC8F?style=for-the-badge&logo=github&logoColor=F5F5E8&labelColor=0d1a0d" />
-  </a>
-  
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/forest-footer?time=night"><img alt="" src="https://questlog.cc/decorations/forest-footer" width="100%" /></picture>
 
-<br>
+<sub>Cevdet Baran Oral</sub>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/forest-footer?time=night">
-    <img alt="" src="https://questlog.cc/decorations/forest-footer" width="100%" />
-  </picture>
-</div>
-
-<div align="center">
-  <sub>2025 Cevdet Baran Oral</sub>
 </div>
