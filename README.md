@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/reading-nook?title=About%20Me&note=Full%20stack%20developer%7Cfrom%20Famagusta%2C%20Cyprus&time=night"><img alt="About me: full stack developer from Famagusta, Cyprus" src="https://questlog.cc/decorations/reading-nook?title=About%20Me&note=Full%20stack%20developer%7Cfrom%20Famagusta%2C%20Cyprus" width="700" /></picture>
+<a href="https://questlog.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/reading-nook?title=About%20Me&note=Full%20stack%20developer%7Cfrom%20Famagusta%2C%20Cyprus&time=night"><img alt="About me: full stack developer from Famagusta, Cyprus" src="https://questlog.cc/decorations/reading-nook?title=About%20Me&note=Full%20stack%20developer%7Cfrom%20Famagusta%2C%20Cyprus" width="700" /></picture></a>
 
 </div>
 
@@ -33,7 +33,7 @@ Also into interface design, vector animation, music production and data science.
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/guild-hall?title=Projects&note=Things%20I%20made%2C%20open%20to%20everyone&time=night"><img alt="Projects" src="https://questlog.cc/decorations/guild-hall?title=Projects&note=Things%20I%20made%2C%20open%20to%20everyone" width="700" /></picture>
+<a href="https://questlog.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/guild-hall?title=Projects&note=Things%20I%20made%2C%20open%20to%20everyone&time=night"><img alt="Projects" src="https://questlog.cc/decorations/guild-hall?title=Projects&note=Things%20I%20made%2C%20open%20to%20everyone" width="700" /></picture></a>
 
 </div>
 
@@ -55,7 +55,7 @@ Also into interface design, vector animation, music production and data science.
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/workbench?title=Technical%20Skills&note=What%20I%20build%20with&time=night"><img alt="Technical skills" src="https://questlog.cc/decorations/workbench?title=Technical%20Skills&note=What%20I%20build%20with" width="700" /></picture>
+<a href="https://questlog.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/workbench?title=Technical%20Skills&note=What%20I%20build%20with&time=night"><img alt="Technical skills" src="https://questlog.cc/decorations/workbench?title=Technical%20Skills&note=What%20I%20build%20with" width="700" /></picture></a>
 
 </div>
 
@@ -71,13 +71,13 @@ Also into interface design, vector animation, music production and data science.
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/crystal-owl?title=Learning%20Now&note=Machine%20learning%2C%20data%20analytics%7Cand%20quantum%20computing&time=night"><img alt="Learning now: machine learning, quantum computing, data analytics" src="https://questlog.cc/decorations/crystal-owl?title=Learning%20Now&note=Machine%20learning%2C%20data%20analytics%7Cand%20quantum%20computing" width="700" /></picture>
+<a href="https://questlog.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/crystal-owl?title=Learning%20Now&note=Machine%20learning%2C%20data%20analytics%7Cand%20quantum%20computing&time=night"><img alt="Learning now: machine learning, quantum computing, data analytics" src="https://questlog.cc/decorations/crystal-owl?title=Learning%20Now&note=Machine%20learning%2C%20data%20analytics%7Cand%20quantum%20computing" width="700" /></picture></a>
 
 </div>
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/enchanted-clearing?title=GitHub%20Activity&note=One%20tree%20for%20every%20month&time=night"><img alt="GitHub activity" src="https://questlog.cc/decorations/enchanted-clearing?title=GitHub%20Activity&note=One%20tree%20for%20every%20month" width="700" /></picture>
+<a href="https://questlog.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/enchanted-clearing?title=GitHub%20Activity&note=One%20tree%20for%20every%20month&time=night"><img alt="GitHub activity" src="https://questlog.cc/decorations/enchanted-clearing?title=GitHub%20Activity&note=One%20tree%20for%20every%20month" width="700" /></picture></a>
 
 <a href="https://questlog.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/BaranDev/forest/night"><img alt="Contribution forest" src="https://questlog.cc/BaranDev/forest" width="700" /></picture></a>
 
@@ -91,7 +91,7 @@ Also into interface design, vector animation, music production and data science.
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/forest-footer?time=night"><img alt="" src="https://questlog.cc/decorations/forest-footer" width="100%" /></picture>
+<a href="https://questlog.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://questlog.cc/decorations/forest-footer?time=night"><img alt="questlog.cc" src="https://questlog.cc/decorations/forest-footer" width="100%" /></picture></a>
 
 <sub>Cevdet Baran Oral</sub>
 
